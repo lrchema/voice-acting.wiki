@@ -30,7 +30,7 @@ I make covers and post them on my [YouTube channel](https://youtube.com/@hemacha
 Below are some recent covers that I think represent my voice and its range reasonably well (Most have full versions linked, but I will share the short versions here) :
 
 Tu Hain Toh (Osman Mir version)
-![Tu Hain Toh](https://img.youtube.com/vi/heQ6A6-bUzM/0.jpg)
+[![Tu Hain Toh](http://img.youtube.com/vi/heQ6A6-bUzM/0.jpg)](http://www.youtube.com/watch?v=heQ6A6-bUzM "Tu Hain Toh")
 
 The Challenge (Epic: The Musical)
 ![The Challenge](https://img.youtube.com/vi/5NBs4aoFoeI/0.jpg)
