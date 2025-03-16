@@ -1,0 +1,38 @@
+# Welcome to Hema's Portfolio!
+
+Hi, I'm Hema, I am a current software engineer, and an aspiring Singer and Voice Actor.
+
+Here are some of my past work, to show a range of what my voice has to offer :)
+
+## Voice Acting Past Works
+
+### Tamil
+
+Punggol Coast Train Announcement (Played in the purple line MRT stations)
+The video is of me being really excited to hear my voice over the speakers, but I dubbed it over with the good audio since there was a lot of background noise
+
+https://github.com/user-attachments/assets/1c50d810-a630-43f7-8c5b-ac964c8bbfdd
+
+Radio Announcement for East-West line closure between Tanah Merah and Tampines in Dec 2024 (Screen recorded live from the radio)
+
+https://github.com/user-attachments/assets/34ff7217-57d2-42bd-afdb-eeacda13a77b
+
+### English
+
+Here is a short compilation of my released English voice acting projects. I have also additionally been casted in a still in-progress project as well as auditioned for several more.
+
+https://github.com/user-attachments/assets/de3f35c8-982a-4dda-b2c5-6823eb119f17
+
+## Singing
+
+I make covers and post them on my [YouTube channel](https://youtube.com/@hemachandrasekaran8969?si=vs4r2Y4uDZhloeUm)
+
+Below are some recent covers that I think represent my voice and its range reasonably well (Most have full versions linked, but I will share the short versions here) :
+
+Tu Hain Toh (Osman Mir version)
+![Tu Hain Toh](https://www.youtube.com/shorts/heQ6A6-bUzM)
+
+The Challenge (Epic: The Musical)
+![The Challenge](https://www.youtube.com/shorts/5NBs4aoFoeI)
+
+
