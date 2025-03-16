@@ -27,12 +27,15 @@ https://github.com/user-attachments/assets/de3f35c8-982a-4dda-b2c5-6823eb119f17
 
 I make covers and post them on my [YouTube channel](https://youtube.com/@hemachandrasekaran8969?si=vs4r2Y4uDZhloeUm)
 
-Below are some recent covers that I think represent my voice and its range reasonably well (Most have full versions linked, but I will share the short versions here) :
+Below are some recent covers that I think represent my voice and its range reasonably well (Most have full versions linked, but I will share the short versions here, please click through to see the videos):
 
-Tu Hain Toh (Osman Mir version)
+Tu Hain Toh (Osman Mir version)  
+
 [![Tu Hain Toh](http://img.youtube.com/vi/heQ6A6-bUzM/0.jpg)](http://www.youtube.com/watch?v=heQ6A6-bUzM "Tu Hain Toh")
 
-The Challenge (Epic: The Musical)
-![The Challenge](https://img.youtube.com/vi/5NBs4aoFoeI/0.jpg)
+The Challenge (Epic: The Musical)  
+[![The Challenge](http://img.youtube.com/vi/5NBs4aoFoeI/0.jpg)](http://www.youtube.com/watch?v=5NBs4aoFoeI "The Challenge")
 
+Lullaby of Woe (Witcher 3)
 
+[![Lullaby of Woe](http://img.youtube.com/vi/4U7ntxHuHvM/0.jpg)](http://www.youtube.com/watch?v=4U7ntxHuHvM "Lullaby of Woe")
