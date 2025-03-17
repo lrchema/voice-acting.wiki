@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/de3f35c8-982a-4dda-b2c5-6823eb119f17
 
 ## Singing
 
-I make covers and post them on my [YouTube channel](https://youtube.com/@hemachandrasekaran8969?si=vs4r2Y4uDZhloeUm)
+I make covers and post them on my [YouTube channel](https://youtube.com/@hemachandrasekaran8969?si=vs4r2Y4uDZhloeUm) and [Instagram](http://instagram.com/lrchema)
 
 Below are some recent covers that I think represent my voice and its range reasonably well (Most have full versions linked, but I will share the short versions here, please click through to see the videos):
 
