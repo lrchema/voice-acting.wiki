@@ -17,6 +17,11 @@ Radio Announcement for East-West line closure between Tanah Merah and Tampines i
 
 https://github.com/user-attachments/assets/34ff7217-57d2-42bd-afdb-eeacda13a77b
 
+Demos of a young girl and boy voice:
+
+https://github.com/user-attachments/assets/2c2ecde3-86ce-456c-87dc-ab8ea57b320e
+
+
 ### English
 
 Here is a short compilation of my released English voice acting projects. I have also additionally been casted in a still in-progress project as well as auditioned for several more.
