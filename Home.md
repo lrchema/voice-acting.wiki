@@ -4,6 +4,20 @@ Hi, I'm Hema, I am a current software engineer, and an aspiring Singer and Voice
 
 Here are some of my past work, to show a range of what my voice has to offer :)
 
+## Demo Reels
+
+Character Voices
+
+https://github.com/user-attachments/assets/b6c9a853-92ac-4861-891d-3ef229607cf7
+
+Commerical Demo
+
+https://github.com/user-attachments/assets/543e0ec0-d279-4304-86a3-b299c1122cf0
+
+Singing Reel
+
+https://github.com/user-attachments/assets/6525b608-3a9b-4b78-95b9-fed76b86cf15
+
 ## Voice Acting Past Works
 
 ### Tamil
